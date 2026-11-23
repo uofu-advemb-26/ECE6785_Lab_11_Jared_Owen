@@ -1,1 +1,10 @@
-.cache
+build
+log
+
+*.log.*
+*-asciinema
+*.pid
+*-profile
+.DS_Store
+.cache/
+lib/.DS_Store
