@@ -55,6 +55,7 @@
 #include "gatt_counter.h"
 #include "btstack.h"
 #include "ble/gatt-service/battery_service_server.h"
+#include "temp_sense.h"
 
 #define HEARTBEAT_PERIOD_MS 1000
 
@@ -84,6 +85,8 @@ static void  heartbeat_handler(struct btstack_timer_source *ts);
 static void beat(void);
 
 #define APP_AD_FLAGS 0x06
+
+static float temperature = -999;
 
 const uint8_t adv_data[] = {
     // Flags general discoverable
@@ -159,6 +162,8 @@ static void heartbeat_handler(struct btstack_timer_source *ts){
         att_server_request_can_send_now_event(con_handle);
     }
 
+    temperature = temperature_poll(); // Read temperature every 100ms
+
     // simulate battery drain
     battery--;
     if (battery < 50) {
@@ -221,6 +226,14 @@ static uint16_t att_read_callback(hci_con_handle_t connection_handle, uint16_t a
     if (att_handle == ATT_CHARACTERISTIC_0000FF11_0000_1000_8000_00805F9B34FB_01_VALUE_HANDLE){
         return att_read_callback_handle_blob((const uint8_t *)counter_string, counter_string_len, offset, buffer, buffer_size);
     }
+
+    if (att_handle == ATTCHARACTERISTIC_272F_01_VALUE_HANDLE){
+        int16_t centi_c = (int16_t) (temperature * 100);
+        uint8_t data[2];
+        little_endian_store_16(data, 0, (uint16_t)centi_c);
+        return att_read_callback_handle_blob(data, sizeof(data), offset, buffer, buffer_size);
+    }
+
     return 0;
 }
 /* LISTING_END */
