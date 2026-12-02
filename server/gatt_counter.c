@@ -227,7 +227,7 @@ static uint16_t att_read_callback(hci_con_handle_t connection_handle, uint16_t a
         return att_read_callback_handle_blob((const uint8_t *)counter_string, counter_string_len, offset, buffer, buffer_size);
     }
 
-    if (att_handle == ATT_CHARACTERISTIC_272F_01_VALUE_HANDLE){
+    if (att_handle == ATT_CHARACTERISTIC_2A6E_01_VALUE_HANDLE){
         int16_t centi_c = (int16_t) (temperature * 100);
         uint8_t data[2];
         little_endian_store_16(data, 0, (uint16_t)centi_c);
