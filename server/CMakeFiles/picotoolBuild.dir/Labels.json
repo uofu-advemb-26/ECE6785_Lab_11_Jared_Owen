@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/CMakeFiles/picotoolBuild"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/CMakeFiles/picotoolBuild.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/CMakeFiles/picotoolBuild-complete.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule"
+		},
+		{
+			"file" : "/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"picotoolBuild"
+		],
+		"name" : "picotoolBuild"
+	}
+}

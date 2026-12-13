@@ -4,14 +4,13 @@ if(WIN32)
 else()
     set(USERHOME $ENV{HOME})
 endif()
-set(sdkVersion 2.0.0)
-set(toolchainVersion 13_2_Rel1)
-set(picotoolVersion 2.0.0)
-if(EXISTS ${USERHOME}/.pico-sdk/cmake/pico-vscode.cmake)
-    include(${USERHOME}/.pico-sdk/cmake/pico-vscode.cmake)
-elseif(DEFINED ENV{PICO_SDK_PATH})
+if (DEFINED PICO_SDK_PATH)
+# Already defined, e.g. -D flag
+elseif (DEFINED ENV{PICO_SDK_PATH})
+# Defined in an environment variable
     set(PICO_SDK_PATH $ENV{PICO_SDK_PATH})
 else()
+# Use the submodule
     set(PICO_SDK_PATH lib/pico-sdk)
 endif()
 

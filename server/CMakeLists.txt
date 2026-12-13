@@ -33,5 +33,6 @@ pico_enable_stdio_usb(lab11_server 1)
 
 pico_add_extra_outputs(lab11_server)
 
+find_program(PICOTOOL picotool)
 
 add_custom_target(flash_server picotool load -f $<TARGET_FILE:lab11_server> DEPENDS lab11_server)

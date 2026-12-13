@@ -1,0 +1,14 @@
+# Target labels
+ picotoolBuild
+# Source files and their labels
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/CMakeFiles/picotoolBuild
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/CMakeFiles/picotoolBuild.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/CMakeFiles/picotoolBuild-complete.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/fern/Programming/ECE6785_Lab_11_Jared_Owen/server/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
